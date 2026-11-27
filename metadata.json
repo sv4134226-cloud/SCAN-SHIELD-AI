@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield AI — Neural Nova",
+  "description": "Security intelligence and scam detection workspace for scanning suspicious messages, URLs, payment requests, phishing emails, and scam calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
